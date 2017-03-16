@@ -20,6 +20,9 @@ This screen will display the top recorded high scores achieved by the user(s). W
 **Options**\
 Screen will display In-Game settings to change sound volume or to mute.
 
+**Credits**\
+This screen will house the names of the games developers, collaborators and contributors.
+
 **Game Play**\
 This is the screen that will display when a user starts a game. It will display the grid and the users battleships. The screen's grid and battleships will react accordingly when a user or AI opponent make a move; hit water, hit or sink a battleship.
 
