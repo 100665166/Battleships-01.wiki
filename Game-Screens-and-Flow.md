@@ -15,25 +15,25 @@ Starting a game moves to Game Difficulty
 * **High Scores**
 User can check the high scores, is accessible from the main menu and after a game has finished.
 
-**Options**
+* **Options**
 Where the user can change the graphic style of the game and adjust the sound settings, is accessible from main menu, game setup and game play screens.
 
-**Credits**
+* **Credits**
 Where the user can see the games credits, accessible from the main menu and from the high scores screen after a game is played.
 
-**Game Difficulty**
+* **Game Difficulty**
 Allows the user to select the difficulty of their game. can only proceed to game setup
 
-**Game Setup**
+* **Game Setup**
 Allows the user to place their ships, can also go to the Options page at any time. Can then move to the gameplay.
 
-**Game Play**
+* **Game Play**
 Where the user plays the game, they can also change the settings at any time
 
-**Win Screen**
+* **Win Screen**
 Shown after game play when the game is finished and the user wins. Proceeds to the high scores screen.
 
-**Lose Screen**
+* **Lose Screen**
 Shown after game play when the game is finished and the user loses. Proceeds to the high scores screen.
 
 ## Game Flow
