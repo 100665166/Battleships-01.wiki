@@ -3,7 +3,7 @@
 ***
 
 ## Graphics
-The game is set in 2D and will be using a top-down perspective camera view. The aesthetic theme is aimed at replicating early 1990's retro pixel graphics.
+The game is set in 2D and will be using a top-down perspective camera view. The aesthetic theme is aimed at replicating Japanese-style pixel art:
 * Simple, animated sprites will be used for the appearance of the various ship classes.
 * The background will be a "flat" ocean with some basic animations to simulate waves.
 * Animated sprites will be used for different events (explosions for when a ship is hit, an attack misses, etc.).
