@@ -1,4 +1,7 @@
-Welcome to the Battleships-01 wiki!
+# Welcome to the Battleships-01 wiki!
+
+***
+
 
 [[images/header.jpg]]
 
