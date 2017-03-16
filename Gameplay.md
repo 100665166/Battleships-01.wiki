@@ -10,4 +10,5 @@ The game is set entirely in 2D and will be using a top-down perspective camera v
 
 Overall, the aesthetic theme will be aimed at replicating Japanese-style pixel art graphics similar to that of Intelligent Systems' Advance Wars for the Nintendo Game Boy Advance handheld console.
 
+[[images/gameplay_example_advancewars.jpg]]
 _image from: https://static5.gamespot.com/uploads/original/123/1239113/3176435-aw1.jpg_
