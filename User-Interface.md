@@ -28,3 +28,12 @@ This screen will display when a user defeats the AI opponent and wins a game of 
 
 **Lose screen**\
 Screen will display when a user is defeated by AI opponent and loses the game of Battleship. It will play a tragic sound/piece of music
+
+
+[[images/UI_gameplay_1.jpg]]
+
+
+[[images/UI_gameplay_2.jpg]]
+
+
+[[images/UI_gameplay_3.jpg]]
