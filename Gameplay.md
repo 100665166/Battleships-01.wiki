@@ -1,5 +1,7 @@
 # Gameplay
 
 ***
-Blow your opponent, that is to say, their battleships up, to Win the game.
+Blow your opponent, that is to say, their battleships up, to Win the game.\
+
+Begin by placing battleships horizontally or vertically on a grid. (AI opponent would have done so to). Then take turns plotting which points on the grid you want to hit. The first player to hit and sink all of the opponents Battleships, Wins.
 
