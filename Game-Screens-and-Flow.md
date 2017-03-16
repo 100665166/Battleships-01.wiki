@@ -6,6 +6,7 @@
 The game has 10 different screens to control the flow of the game.
 
 **Opening Splash Screen**
+
 Shows at the start of the game when opened and displays the developers, only moves to Main Menu
 
 **Main Menu**
