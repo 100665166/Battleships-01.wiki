@@ -5,15 +5,14 @@
 
 The game has 10 different screens to control the flow of the game.
 
-**Opening Splash Screen**
-
+* **Opening Splash Screen**
 Shows at the start of the game when opened and displays the developers, only moves to Main Menu
 
-**Main Menu**
+* **Main Menu**
 Allows the user to look at the credits, high scores, change options and start a game.
 Starting a game moves to Game Difficulty
 
-**High Scores**
+* **High Scores**
 User can check the high scores, is accessible from the main menu and after a game has finished.
 
 **Options**
