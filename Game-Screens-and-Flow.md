@@ -2,6 +2,7 @@
 
 ***
 ## Screens
+
 The game has 10 different screens to control the flow of the game.
 
 **Opening Splash Screen**
