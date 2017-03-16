@@ -3,9 +3,10 @@
 ***
 
 ## Graphics
-The game plays in 2D and will be using a top-down perspective camera view.
-* Simple, animated pixel sprites will be used for the appearance of the various ship classes.
+The game is set in 2D and will be using a top-down perspective camera view. The aesthetic theme is aimed at replicating early 1990's retro pixel graphics.
+* Simple, animated sprites will be used for the appearance of the various ship classes.
 * The background will be a "flat" ocean with some basic animations to simulate waves.
+* Animated sprites will be used for different events (explosions for when a ship is hit, an attack misses, etc.).
 
 ## Audio
 ### Music
@@ -16,5 +17,4 @@ The game will utilise two main background music tracks that change depending on 
 ### Sound Effects
 There will be sounds that are played throughout the game varying on player actions:
 * Ships will play sounds when "firing" at a location.
-* Confirmation sounds (either an explosion or simply a water splash sound) will play when an opposing ship is hit or there is a miss.
-* 
+* Confirmation sounds (either an explosion or simply a water splash sound) will play when an opposing ship is hit or there is a miss, allowing players to easily identify whether they were successful or not.
