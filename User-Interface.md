@@ -37,3 +37,5 @@ Screen will display when a user is defeated by AI opponent and loses the game of
 
 
 [[images/UI_gameplay_3.jpg]]
+
+[[https://i.ytimg.com/vi/iFQAQQlwKmw/maxresdefault.jpg]]
