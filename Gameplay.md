@@ -1,12 +1,17 @@
 # Gameplay
 
 ***
-Blow your opponent, that is to say, their battleships up, to Win the game.\
 
-Begin by placing battleships horizontally or vertically on a grid. (AI opponent would have done so to). Then take turns plotting which points on the grid you want to hit. The first player to hit and sink all of the opponents Battleships, Wins.
+# Overall
+Blow your opponent, that is to say, their battleships up, to win the game.
 
 # Gameplay Mechanics
 Turn-based.
+
+Players begin by placing battleships horizontally or vertically on a grid (if playing against AI then this is automatically done).
+
+Turns are then taken plotting which points on the grid you want to hit. The first player to hit and sink all of the opponents ships wins.
+
 ## Victory/Defeat Conditions
 There is no time limit for the rest of the game.
 Victory only requires one player to destroy all of the opposing player's ships while keeping their own intact.
