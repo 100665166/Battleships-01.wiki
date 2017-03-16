@@ -1,9 +1,9 @@
 # Gameplay Overview
 
 ***
-##Introduction
+## Introduction
 Battleships will involve 2 players competing against each other to obtain victory. The game will be played on ruled grids on paper or on anything that simulates a board. Before the game starts, each player will be allowed time to place their battle ships in any designated coordinates as they wish within the ruled grid they are given. It should be noted that battle ships can only be placed vertically or horizontally in the grid (placing battle ships diagonally is against the rules). Every battleship that players are given will have differences in sizes in which that occupy the grid. The biggest battleship (the carrier) occupies 5 coordinates while the smallest battleship (the destroyer) occupies only 2 spaces. There are in total of 5 battleships that each player will be able to place.  All battleships the player has placed onto the grid will be hidden from the player they are against during the game.
 
-##Gameplay
+## Gameplay
 Once the game commences, the 2 players will consecutively take turns each calling out one coordinate that they wish to shoot a missile at. As said previously, a player's battleship will be hidden against their opponent in the game, though, if a player's missile or the coordinate that a player has called out lands on the opponent's battleship, the opponent's battleship will be accordingly revealed **only** within the coordinate called or selected by the player. This means that landing a missile on a battleship will not reveal every coordinate the battleship occupies on the grid. For example, if a ship occupies coordinates A-1 to A-5, shooting a missile on A-3 will only reveal a partial part of the ship, that is, in the A-3 coordinate. A player will obtain victory when he/she has landed missiles on all of their opponent's ships' occupied space (coordinates) on the grid, thus destroying all their battleships that they placed before the game started. 
   
