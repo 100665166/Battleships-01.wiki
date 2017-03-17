@@ -8,9 +8,11 @@ Blow up the opponent's ships to win the game.
 # Gameplay Mechanics
 Turn-based strategy.
 
-Players begin by placing battleships horizontally or vertically on a grid (if playing against AI then this is automatically done). There is a limited amount of time allotted for this.
+* Players begin by placing battleships horizontally or vertically on a grid (if playing against AI then this is automatically done). There is a limited amount of time allotted for this.
 
-Turns are then taken plotting which points on the grid you want to hit. The first player to hit and sink all of the opponents ships wins.
+* Turns are then taken plotting which points on the grid you want to hit. The first player to hit and sink all of the opponents ships wins.
+
+* Only the part of the ship that has been hit will have its location be revealed. The rest if the ship remains hidden.
 
 ## Victory/Defeat Conditions
 There is no time limit for the rest of the game.
