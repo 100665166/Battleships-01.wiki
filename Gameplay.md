@@ -22,7 +22,7 @@ Victory only requires one player to destroy all of the opposing player's ships w
 # Art Style
 The game is set entirely in 2D and will be using a top-down perspective camera view.
 
-Overall, the aesthetic theme will be aimed at replicating Japanese-style pixel art graphics similar to that of Intelligent Systems' Advance Wars for the Nintendo Game Boy Advance handheld console.
+Overall, the aesthetic theme will be aimed at replicating Japanese-style pixel art graphics similar to that of Intelligent Systems' [Advance Wars](http://www.nintendolife.com/games/gba/advance_wars) for the Nintendo Game Boy Advance handheld console.
 
 [[images/gameplay_example_advancewars.jpg]]
 
