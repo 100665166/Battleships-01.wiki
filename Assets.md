@@ -7,6 +7,7 @@ As the game is set in 2D and will be using a top-down perspective camera view:
 * Simple, animated sprites will be used for the appearance of the various ship classes.
 * The background will be a "flat" ocean with some basic animations to simulate waves.
 * Animated sprites will be used for different events (explosions for when a ship is hit, an attack misses, etc.).
+* Majority of sprites will contain up to 2-3 frames per animation (variable depending on the type of object).
 
 ## Audio
 ### Music
