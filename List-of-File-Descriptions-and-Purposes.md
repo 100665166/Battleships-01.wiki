@@ -18,17 +18,17 @@
 ## Main Directory
 ### *.gitignore*
 Informs github to ignore tracking the **bin** and **tmp** folders, out.log logfile, and the **.DS_STORE** Desktop Services Store file. They will not be committed to the master branch of the repository.
-### build.sh
+### *build.sh*
 Shell script used to compile the BattleShips game.
-### clean.sh
+### *clean.sh*
 Shell script used to clear the **bin** and **tmp** folders of all existing files.
-### run.sh
+### *run.sh*
 Shell script used to run the BattleShips game. Requires the game to be compiled first via **build.sh**.
-### README.md
+### *README.md*
 Markdown file. Contains a basic description of the BattleShips game and lists requirements and instructions on how to compile and run it.
-### contributors.txt
+### *contributors.txt*
 Credit list containing names of the original program creators.
-### out.log
+### *out.log*
 Logfile automatically created and updated every time the program is compiled.
 
 ## Code Assets
