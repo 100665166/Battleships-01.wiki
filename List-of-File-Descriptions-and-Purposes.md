@@ -24,6 +24,12 @@ Shell script used to compile the BattleShips game.
 Shell script used to clear the **bin** and **tmp** folders of all existing files.
 ### run.sh
 Shell script used to run the BattleShips game. Requires the game to be compiled first via **build.sh**.
+### README.md
+Markdown file. Contains a basic description of the BattleShips game and lists requirements and instructions on how to compile and run it.
+### contributors.txt
+Credit list containing names of the original program creators.
+### out.log
+Logfile automatically created and updated every time the program is compiled.
 
 ## Code Assets
 ### Controllers
