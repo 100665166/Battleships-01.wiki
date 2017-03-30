@@ -10,7 +10,7 @@
 ## Identified by Ben
 * High scores do not properly save
 
-## patrick's list
+## Identified by Patrick
 
 - issues with placing battleships onto board: x and y coordinates of mouse clicks when attempting to place battleships do not match the actual coordinates on the board, buttons (up, right) do not correctly shift battleships to the right direction.
 - recently high scored numbers do not (or inconsistently) show up on the 'scores' board. EDIT: recently new scores show up after 1 play through of a game.
