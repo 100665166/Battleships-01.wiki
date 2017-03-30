@@ -1,2 +1,5 @@
-# BATTLESHIP FUNCTIONAL ISSUES 
-(all members create own list, then merge together later)
+# Identified Issues
+
+***
+
+* Ship deployment uses incorrect Y-axis coordinate for mouse placement.
