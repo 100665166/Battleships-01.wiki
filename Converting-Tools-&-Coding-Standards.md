@@ -26,3 +26,7 @@ Telerik has been chosen as the final code converting website/program do to the b
 
 ***
 ## Standards
+
+The converted program will adhere to the standards set out in accordance to the **C# Coding Conventions** guidelines available on the Microsoft Developer Network website.
+
+https://msdn.microsoft.com/en-us/library/ff926074.aspx
